@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "lastPersistedAt": "2026-08-22T02:03:11.050Z",
+  "sessionCount": 15,
+  "sessions": [
+    {
+      "id": "1d60a296fa8eef3c67872112f1520289",
+      "userId": "usr-1787279546330-02c4z",
+      "tokenHash": "30f03fe68320a7e3cda4d1f09c7fc30785b15e741db654a4d4dc4499d5c872e4",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-21 02:32:26",
+      "expiresAt": "2026-08-28 02:32:26",
+      "revokedAt": "2026-08-21 02:32:26"
+    },
+    {
+      "id": "d916e36e00f7130e4abf36ee7db8e3f2",
+      "userId": "usr-1787279546330-02c4z",
+      "tokenHash": "f94c983591489331a8c18cdb156dc204644ef3ed96b611e3d9b931c95041b6bb",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-21 02:32:26",
+      "expiresAt": "2026-08-28 02:32:26",
+      "revokedAt": null
+    },
+    {
+      "id": "2761ef3f086b1262b69d6af6b248aee7",
+      "userId": "usr-1787279629403-s8ho1",
+      "tokenHash": "858a74ce8a0554bdf439b55adf9a14c80a65ac321eeaf7d7b698a6e56de0d5ec",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-21 02:33:49",
+      "expiresAt": "2026-08-28 02:33:49",
+      "revokedAt": "2026-08-21 02:33:49"
+    },
+    {
+      "id": "e003d76616f3a7c29c2834db4ddedc1b",
+      "userId": "usr-1787279629403-s8ho1",
+      "tokenHash": "3f931fdb1bd716c928a49d52119c0bd7c87d1c1b380e0f0ef8b30160fd2fb475",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-21 02:33:49",
+      "expiresAt": "2026-08-28 02:33:49",
+      "revokedAt": null
+    },
+    {
+      "id": "3b2211bf5cf702201a06ee245a93f6ef",
+      "userId": "usr-lucas-01",
+      "tokenHash": "b0601bf255de128b3bb2aae7bc72607940f9c1ebd7c92da537e521799fe885f0",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-21 03:03:21",
+      "expiresAt": "2026-08-28 03:03:21",
+      "revokedAt": null
+    },
+    {
+      "id": "827ac202f19a19b9f98287662e2357a9",
+      "userId": "usr-1787281701029-cqo1v",
+      "tokenHash": "71c40a21eb1303ea906c7153ca88e4c7826741b9cc711affa914414e9bdc7907",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-21 03:08:21",
+      "expiresAt": "2026-08-28 03:08:21",
+      "revokedAt": null
+    },
+    {
+      "id": "1cccefeaca594a134ffdc4f7d238bcae",
+      "userId": "usr-1787281843570-aq3wr",
+      "tokenHash": "e79e13ae7c36503a099de232adb573058a71099ec7373d26b00b598665e3623a",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-21 03:10:43",
+      "expiresAt": "2026-08-28 03:10:43",
+      "revokedAt": "2026-08-21 03:10:43"
+    },
+    {
+      "id": "77a5d81d552394e881f61e603f577037",
+      "userId": "usr-1787281945478-j1ufu",
+      "tokenHash": "f720c56aabddb601b6b109f74ecd22bea25f2929f2b3e07171ab4c7e8701c4af",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-21 03:12:25",
+      "expiresAt": "2026-08-28 03:12:25",
+      "revokedAt": "2026-08-21 03:12:25"
+    },
+    {
+      "id": "76d513a03907134db4cca7fe0e9a92ae",
+      "userId": "usr-lucas-01",
+      "tokenHash": "064abcfed3f19fb7f3f2f267a39f7de9acee8fbd4c5896eeb328fc7dd11cd049",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-22 00:31:42",
+      "expiresAt": "2026-08-29 00:31:42",
+      "revokedAt": null
+    },
+    {
+      "id": "593ab67ed679c22e5e3c8a0f20d174c1",
+      "userId": "usr-lucas-01",
+      "tokenHash": "efcf58e984e1c7e930844b0d1c03227bdf6b0dda4932e727b4150e8c6423ac73",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-22 00:32:42",
+      "expiresAt": "2026-08-29 00:32:42",
+      "revokedAt": null
+    },
+    {
+      "id": "5ef81d7427a89d89659b55b8052f8829",
+      "userId": "usr-lucas-01",
+      "tokenHash": "7d79ee9768c2d775dd95ed72ed28fae6ad3713bc2cb967c32eb2d3acae181cba",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-22 00:32:56",
+      "expiresAt": "2026-08-29 00:32:56",
+      "revokedAt": null
+    },
+    {
+      "id": "f3f233c5186b26db5a9da02d0f510e2c",
+      "userId": "usr-security-test",
+      "tokenHash": "a2ea469be6f0542aa2a8afdb70978d1f77bc26968a5a34111281135c40038522",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-22 00:55:38",
+      "expiresAt": "2026-08-29 00:55:38",
+      "revokedAt": null
+    },
+    {
+      "id": "df60fd237dd9a261655bbfe76f09e1c4",
+      "userId": "usr-security-test",
+      "tokenHash": "91b22beada4c1d2152217f17a1b81f55212c9f633c103d02f5aba852c0a283e4",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-22 01:55:52",
+      "expiresAt": "2026-08-29 01:55:52",
+      "revokedAt": null
+    },
+    {
+      "id": "6f8fe0c90a73526d87886dcbfa338051",
+      "userId": "usr-1787352693079-wh1ua",
+      "tokenHash": "cca330ce31bad3fe8a97b30aef622e5d35982a529d6c21e1f679fc9ac3668a8b",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-22 02:02:28",
+      "expiresAt": "2026-08-29 02:02:28",
+      "revokedAt": null
+    },
+    {
+      "id": "3d13fa7080e83725e12fb86f5723f4bb",
+      "userId": "usr-1787352693079-wh1ua",
+      "tokenHash": "d1b440740819ab881ba4474ea1e38775a97711df96b9bebf481233d2ecfbe6a1",
+      "userAgent": "",
+      "ipAddress": "",
+      "createdAt": "2026-08-22 02:03:11",
+      "expiresAt": "2026-08-29 02:03:10",
+      "revokedAt": null
+    }
+  ]
+}

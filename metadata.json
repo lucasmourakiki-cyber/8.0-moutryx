@@ -1,0 +1,6 @@
+{
+  "name": "MOUTRYX - Gestão Aeroagrícola",
+  "description": "Plataforma SaaS completa de gestão operacional, financeira, agronômica e comercial (MOUTRYX REATIVA 2.0) para empresas de pulverização com drones agrícolas.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

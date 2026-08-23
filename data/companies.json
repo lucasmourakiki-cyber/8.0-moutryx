@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "lastPersistedAt": "2026-08-21T03:12:25.412Z",
+  "companyCount": 11,
+  "companies": [
+    {
+      "id": "comp-1",
+      "name": "Moutryx Aviação Agrícola Ltda",
+      "tradeName": "Moutryx Aeroagrícola",
+      "document": "12.345.678/0001-90",
+      "email": "contato@moutryx.com",
+      "phone": "(66) 3544-1200",
+      "active": true,
+      "createdAt": "2026-01-01 00:00:00",
+      "updatedAt": "2026-01-01 00:00:00"
+    },
+    {
+      "id": "comp-2",
+      "name": "AgroFly Pulverizações e Drones S.A.",
+      "tradeName": "AgroFly Drones",
+      "document": "98.765.432/0001-10",
+      "email": "operacoes@agrofly.com.br",
+      "phone": "(66) 3544-8800",
+      "active": true,
+      "createdAt": "2026-01-15 00:00:00",
+      "updatedAt": "2026-01-15 00:00:00"
+    },
+    {
+      "id": "comp-tenantA-1787281700943_gdgg",
+      "name": "AeroAgro Tenant A 1787281700943_gdgg",
+      "tradeName": "AeroAgro A",
+      "active": true,
+      "createdAt": "2026-08-21 03:08:20",
+      "updatedAt": "2026-08-21 03:08:20"
+    },
+    {
+      "id": "comp-tenantB-1787281700943_gdgg",
+      "name": "Pulveriza Tenant B 1787281700943_gdgg",
+      "tradeName": "Pulveriza B",
+      "active": true,
+      "createdAt": "2026-08-21 03:08:20",
+      "updatedAt": "2026-08-21 03:08:20"
+    },
+    {
+      "id": "comp-audit-1787281700943_gdgg",
+      "name": "Moutryx Agrícola Audit 1787281700943_gdgg",
+      "tradeName": "Moutryx Audit",
+      "active": true,
+      "createdAt": "2026-08-21 03:08:20",
+      "updatedAt": "2026-08-21 03:08:20"
+    },
+    {
+      "id": "comp-tenantA-1787281843498_j9d0",
+      "name": "AeroAgro Tenant A 1787281843498_j9d0",
+      "tradeName": "AeroAgro A",
+      "document": "11.222.333/0001-44",
+      "cnpj": "11.222.333/0001-44",
+      "city": "Sorriso",
+      "state": "MT",
+      "plan": "enterprise",
+      "active": true,
+      "createdAt": "2026-08-21 03:10:43",
+      "updatedAt": "2026-08-21 03:10:43"
+    },
+    {
+      "id": "comp-tenantB-1787281843498_j9d0",
+      "name": "Pulveriza Tenant B 1787281843498_j9d0",
+      "tradeName": "Pulveriza B",
+      "document": "55.666.777/0001-88",
+      "cnpj": "55.666.777/0001-88",
+      "city": "Rio Verde",
+      "state": "GO",
+      "plan": "professional",
+      "active": true,
+      "createdAt": "2026-08-21 03:10:43",
+      "updatedAt": "2026-08-21 03:10:43"
+    },
+    {
+      "id": "comp-audit-1787281843498_j9d0",
+      "name": "Moutryx Agrícola Audit 1787281843498_j9d0",
+      "tradeName": "Moutryx Audit",
+      "document": "99.888.777/0001-66",
+      "cnpj": "99.888.777/0001-66",
+      "city": "Primavera do Leste",
+      "state": "MT",
+      "plan": "enterprise",
+      "active": true,
+      "createdAt": "2026-08-21 03:10:43",
+      "updatedAt": "2026-08-21 03:10:43"
+    },
+    {
+      "id": "comp-tenantA-1787281945396_cf3i",
+      "name": "AeroAgro Tenant A 1787281945396_cf3i",
+      "tradeName": "AeroAgro A",
+      "document": "11.222.333/0001-44",
+      "cnpj": "11.222.333/0001-44",
+      "city": "Sorriso",
+      "state": "MT",
+      "plan": "enterprise",
+      "active": true,
+      "createdAt": "2026-08-21 03:12:25",
+      "updatedAt": "2026-08-21 03:12:25"
+    },
+    {
+      "id": "comp-tenantB-1787281945396_cf3i",
+      "name": "Pulveriza Tenant B 1787281945396_cf3i",
+      "tradeName": "Pulveriza B",
+      "document": "55.666.777/0001-88",
+      "cnpj": "55.666.777/0001-88",
+      "city": "Rio Verde",
+      "state": "GO",
+      "plan": "professional",
+      "active": true,
+      "createdAt": "2026-08-21 03:12:25",
+      "updatedAt": "2026-08-21 03:12:25"
+    },
+    {
+      "id": "comp-audit-1787281945396_cf3i",
+      "name": "Moutryx Agrícola Audit 1787281945396_cf3i",
+      "tradeName": "Moutryx Audit",
+      "document": "99.888.777/0001-66",
+      "cnpj": "99.888.777/0001-66",
+      "city": "Primavera do Leste",
+      "state": "MT",
+      "plan": "enterprise",
+      "active": true,
+      "createdAt": "2026-08-21 03:12:25",
+      "updatedAt": "2026-08-21 03:12:25"
+    }
+  ]
+}

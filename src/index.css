@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary-dark: #123C2A;
+    --color-primary: #2F6B3F;
+    --color-primary-hover: #245431;
+    --color-leaf: #5F8F4E;
+    --color-sand: #D8C7A3;
+    --color-graphite: #17211C;
+    --color-bg: #F4F6F1;
+    --color-surface: #FFFFFF;
+    --color-amber: #C6922E;
+    --color-danger: #B94A48;
+  }
+
+  body {
+    background-color: #F4F6F1;
+    color: #17211C;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D8C7A3;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5F8F4E;
+}
+
+/* ==========================================================================
+   PRINT STYLES FOR SERVICE ORDERS, QUOTES & REPORTS
+   ========================================================================== */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm 15mm;
+  }
+
+  /* Reset all background styling and hide screen navigation */
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 10pt !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide screen chrome: navigation, sidebars, buttons, backdrop overlays */
+  nav,
+  aside,
+  header,
+  footer,
+  .no-print,
+  button,
+  input,
+  select,
+  [role="dialog"] > div:first-child:not([id^="printable"]) {
+    /* Hide decorative backdrops */
+  }
+
+  /* Neutralize fixed modal overlay when printing directly */
+  .fixed.inset-0 {
+    position: static !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  /* Remove modal constraints */
+  .fixed.inset-0 > div {
+    max-width: 100% !important;
+    max-height: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Keep only the printable document clean and full width */
+  #printable-os,
+  #printable-quote,
+  #printable-report,
+  .printable-document {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: #ffffff !important;
+  }
+
+  /* Avoid page break inside signature lines and summary boxes */
+  .avoid-break,
+  .grid,
+  table,
+  tr {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+}
+
